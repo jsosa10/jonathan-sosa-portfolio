@@ -1,0 +1,190 @@
+{
+ "asOf": "2026-07-10",
+ "seed": 20261206,
+ "partTypes": [
+  {
+   "name": "Engine assembly",
+   "onHand": 157,
+   "soldLast12": 187,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 73
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 36
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 34
+    },
+    {
+     "name": "Over a year",
+     "units": 14
+    }
+   ]
+  },
+  {
+   "name": "Transmission",
+   "onHand": 190,
+   "soldLast12": 137,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 54
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 49
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 51
+    },
+    {
+     "name": "Over a year",
+     "units": 36
+    }
+   ]
+  },
+  {
+   "name": "Cylinder head",
+   "onHand": 33,
+   "soldLast12": 18,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 8
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 9
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 6
+    },
+    {
+     "name": "Over a year",
+     "units": 10
+    }
+   ]
+  },
+  {
+   "name": "Transfer case",
+   "onHand": 26,
+   "soldLast12": 15,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 11
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 2
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 7
+    },
+    {
+     "name": "Over a year",
+     "units": 6
+    }
+   ]
+  },
+  {
+   "name": "Rear axle assembly",
+   "onHand": 19,
+   "soldLast12": 13,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 8
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 3
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 4
+    },
+    {
+     "name": "Over a year",
+     "units": 4
+    }
+   ]
+  },
+  {
+   "name": "Engine control module",
+   "onHand": 93,
+   "soldLast12": 20,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 9
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 12
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 19
+    },
+    {
+     "name": "Over a year",
+     "units": 53
+    }
+   ]
+  },
+  {
+   "name": "Alternator",
+   "onHand": 80,
+   "soldLast12": 26,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 14
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 10
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 20
+    },
+    {
+     "name": "Over a year",
+     "units": 36
+    }
+   ]
+  },
+  {
+   "name": "Starter motor",
+   "onHand": 63,
+   "soldLast12": 12,
+   "ages": [
+    {
+     "name": "Under 90 days",
+     "units": 10
+    },
+    {
+     "name": "90 to 180 days",
+     "units": 9
+    },
+    {
+     "name": "181 to 365 days",
+     "units": 7
+    },
+    {
+     "name": "Over a year",
+     "units": 37
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "asOf": "2026-07-10",
+ "months": [
+  {
+   "month": "2022-07",
+   "revenue": 12581,
+   "invoices": 5,
+   "units": 6
+  },
+  {
+   "month": "2022-08",
+   "revenue": 9329,
+   "invoices": 5,
+   "units": 6
+  },
+  {
+   "month": "2022-09",
+   "revenue": 19529,
+   "invoices": 11,
+   "units": 12
+  },
+  {
+   "month": "2022-10",
+   "revenue": 16748,
+   "invoices": 9,
+   "units": 9
+  },
+  {
+   "month": "2022-11",
+   "revenue": 23950,
+   "invoices": 10,
+   "units": 16
+  },
+  {
+   "month": "2022-12",
+   "revenue": 23540,
+   "invoices": 14,
+   "units": 17
+  },
+  {
+   "month": "2023-01",
+   "revenue": 27177,
+   "invoices": 12,
+   "units": 15
+  },
+  {
+   "month": "2023-02",
+   "revenue": 26181,
+   "invoices": 15,
+   "units": 19
+  },
+  {
+   "month": "2023-03",
+   "revenue": 48595,
+   "invoices": 27,
+   "units": 36
+  },
+  {
+   "month": "2023-04",
+   "revenue": 13122,
+   "invoices": 12,
+   "units": 14
+  },
+  {
+   "month": "2023-05",
+   "revenue": 31162,
+   "invoices": 21,
+   "units": 23
+  },
+  {
+   "month": "2023-06",
+   "revenue": 30845,
+   "invoices": 16,
+   "units": 20
+  },
+  {
+   "month": "2023-07",
+   "revenue": 35647,
+   "invoices": 17,
+   "units": 26
+  },
+  {
+   "month": "2023-08",
+   "revenue": 58478,
+   "invoices": 27,
+   "units": 39
+  },
+  {
+   "month": "2023-09",
+   "revenue": 36237,
+   "invoices": 21,
+   "units": 23
+  },
+  {
+   "month": "2023-10",
+   "revenue": 44672,
+   "invoices": 20,
+   "units": 26
+  },
+  {
+   "month": "2023-11",
+   "revenue": 20267,
+   "invoices": 11,
+   "units": 14
+  },
+  {
+   "month": "2023-12",
+   "revenue": 28212,
+   "invoices": 16,
+   "units": 18
+  },
+  {
+   "month": "2024-01",
+   "revenue": 60833,
+   "invoices": 27,
+   "units": 33
+  },
+  {
+   "month": "2024-02",
+   "revenue": 53449,
+   "invoices": 22,
+   "units": 34
+  },
+  {
+   "month": "2024-03",
+   "revenue": 31216,
+   "invoices": 21,
+   "units": 24
+  },
+  {
+   "month": "2024-04",
+   "revenue": 55847,
+   "invoices": 21,
+   "units": 29
+  },
+  {
+   "month": "2024-05",
+   "revenue": 26968,
+   "invoices": 16,
+   "units": 18
+  },
+  {
+   "month": "2024-06",
+   "revenue": 49702,
+   "invoices": 21,
+   "units": 30
+  },
+  {
+   "month": "2024-07",
+   "revenue": 57455,
+   "invoices": 27,
+   "units": 32
+  },
+  {
+   "month": "2024-08",
+   "revenue": 64000,
+   "invoices": 32,
+   "units": 38
+  },
+  {
+   "month": "2024-09",
+   "revenue": 29491,
+   "invoices": 14,
+   "units": 20
+  },
+  {
+   "month": "2024-10",
+   "revenue": 32411,
+   "invoices": 22,
+   "units": 24
+  },
+  {
+   "month": "2024-11",
+   "revenue": 41907,
+   "invoices": 22,
+   "units": 29
+  },
+  {
+   "month": "2024-12",
+   "revenue": 65503,
+   "invoices": 31,
+   "units": 42
+  },
+  {
+   "month": "2025-01",
+   "revenue": 54059,
+   "invoices": 26,
+   "units": 33
+  },
+  {
+   "month": "2025-02",
+   "revenue": 32666,
+   "invoices": 17,
+   "units": 21
+  },
+  {
+   "month": "2025-03",
+   "revenue": 53457,
+   "invoices": 28,
+   "units": 34
+  },
+  {
+   "month": "2025-04",
+   "revenue": 47487,
+   "invoices": 30,
+   "units": 39
+  },
+  {
+   "month": "2025-05",
+   "revenue": 49397,
+   "invoices": 29,
+   "units": 35
+  },
+  {
+   "month": "2025-06",
+   "revenue": 57677,
+   "invoices": 33,
+   "units": 43
+  },
+  {
+   "month": "2025-07",
+   "revenue": 87330,
+   "invoices": 41,
+   "units": 52
+  },
+  {
+   "month": "2025-08",
+   "revenue": 66258,
+   "invoices": 34,
+   "units": 43
+  },
+  {
+   "month": "2025-09",
+   "revenue": 40638,
+   "invoices": 17,
+   "units": 21
+  },
+  {
+   "month": "2025-10",
+   "revenue": 61131,
+   "invoices": 30,
+   "units": 38
+  },
+  {
+   "month": "2025-11",
+   "revenue": 44964,
+   "invoices": 27,
+   "units": 31
+  },
+  {
+   "month": "2025-12",
+   "revenue": 54036,
+   "invoices": 26,
+   "units": 34
+  },
+  {
+   "month": "2026-01",
+   "revenue": 40965,
+   "invoices": 25,
+   "units": 29
+  },
+  {
+   "month": "2026-02",
+   "revenue": 42147,
+   "invoices": 22,
+   "units": 29
+  },
+  {
+   "month": "2026-03",
+   "revenue": 57145,
+   "invoices": 32,
+   "units": 38
+  },
+  {
+   "month": "2026-04",
+   "revenue": 48403,
+   "invoices": 30,
+   "units": 32
+  },
+  {
+   "month": "2026-05",
+   "revenue": 71776,
+   "invoices": 36,
+   "units": 44
+  },
+  {
+   "month": "2026-06",
+   "revenue": 67275,
+   "invoices": 31,
+   "units": 38
+  },
+  {
+   "month": "2026-07",
+   "revenue": 26290,
+   "invoices": 17,
+   "units": 19
+  }
+ ],
+ "partTypes": [
+  {
+   "name": "Engine assembly",
+   "units": 574,
+   "revenue": 1247700,
+   "unitsLast12": 187
+  },
+  {
+   "name": "Transmission",
+   "units": 445,
+   "revenue": 728195,
+   "unitsLast12": 137
+  },
+  {
+   "name": "Cylinder head",
+   "units": 69,
+   "revenue": 28382,
+   "unitsLast12": 18
+  },
+  {
+   "name": "Transfer case",
+   "units": 50,
+   "revenue": 26952,
+   "unitsLast12": 15
+  },
+  {
+   "name": "Rear axle assembly",
+   "units": 44,
+   "revenue": 24651,
+   "unitsLast12": 13
+  },
+  {
+   "name": "Engine control module",
+   "units": 48,
+   "revenue": 9125,
+   "unitsLast12": 20
+  },
+  {
+   "name": "Alternator",
+   "units": 69,
+   "revenue": 8062,
+   "unitsLast12": 26
+  },
+  {
+   "name": "Starter motor",
+   "units": 46,
+   "revenue": 5088,
+   "unitsLast12": 12
+  }
+ ],
+ "customers": [
+  {
+   "name": "El Compadre Mecanico",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 1,
+   "orders": 132,
+   "spend": 258144,
+   "last": "2026-07-09"
+  },
+  {
+   "name": "Golden State Wrecking LLC",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 5,
+   "orders": 111,
+   "spend": 205726,
+   "last": "2026-07-05"
+  },
+  {
+   "name": "Pacific Coast Motors Inc",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 1,
+   "orders": 96,
+   "spend": 181267,
+   "last": "2026-07-09"
+  },
+  {
+   "name": "Bayside Transmission Shop",
+   "city": "Monterey",
+   "type": "shop",
+   "daysSince": 11,
+   "orders": 73,
+   "spend": 154623,
+   "last": "2026-06-29"
+  },
+  {
+   "name": "Los Banos Truck Repair",
+   "city": "Los Banos",
+   "type": "shop",
+   "daysSince": 6,
+   "orders": 64,
+   "spend": 129184,
+   "last": "2026-07-04"
+  },
+  {
+   "name": "Salinas Valley Auto Repair",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 2,
+   "orders": 68,
+   "spend": 128301,
+   "last": "2026-07-08"
+  },
+  {
+   "name": "Coastal Tire & Auto",
+   "city": "Seaside",
+   "type": "shop",
+   "daysSince": 3,
+   "orders": 57,
+   "spend": 123995,
+   "last": "2026-07-07"
+  },
+  {
+   "name": "Rodriguez Towing & Recovery",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 5,
+   "orders": 56,
+   "spend": 107144,
+   "last": "2026-07-05"
+  },
+  {
+   "name": "Watsonville Auto Clinic",
+   "city": "Watsonville",
+   "type": "shop",
+   "daysSince": 578,
+   "orders": 40,
+   "spend": 83757,
+   "last": "2024-12-09"
+  },
+  {
+   "name": "Martinez Mecanica General",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 22,
+   "orders": 44,
+   "spend": 81082,
+   "last": "2026-06-18"
+  },
+  {
+   "name": "Garcia Bros Body Shop",
+   "city": "Salinas",
+   "type": "shop",
+   "daysSince": 930,
+   "orders": 46,
+   "spend": 76979,
+   "last": "2023-12-23"
+  },
+  {
+   "name": "Delgado Auto Sales Inc",
+   "city": "Gilroy",
+   "type": "shop",
+   "daysSince": 2,
+   "orders": 28,
+   "spend": 56582,
+   "last": "2026-07-08"
+  },
+  {
+   "name": "Maria Gonzalez",
+   "city": "Salinas",
+   "type": "individual",
+   "daysSince": 55,
+   "orders": 27,
+   "spend": 54861,
+   "last": "2026-05-16"
+  },
+  {
+   "name": "Central Coast Recyclers",
+   "city": "Marina",
+   "type": "shop",
+   "daysSince": 12,
+   "orders": 24,
+   "spend": 46385,
+   "last": "2026-06-28"
+  },
+  {
+   "name": "Robert Chen",
+   "city": "San Jose",
+   "type": "individual",
+   "daysSince": 98,
+   "orders": 26,
+   "spend": 43983,
+   "last": "2026-04-03"
+  },
+  {
+   "name": "Castroville Farm Equipment Co",
+   "city": "Castroville",
+   "type": "shop",
+   "daysSince": 428,
+   "orders": 17,
+   "spend": 42424,
+   "last": "2025-05-08"
+  },
+  {
+   "name": "Morgan Hill Motorsports LLC",
+   "city": "Morgan Hill",
+   "type": "shop",
+   "daysSince": 47,
+   "orders": 21,
+   "spend": 41604,
+   "last": "2026-05-24"
+  },
+  {
+   "name": "Lupe Ramirez",
+   "city": "Greenfield",
+   "type": "individual",
+   "daysSince": 3,
+   "orders": 27,
+   "spend": 38939,
+   "last": "2026-07-07"
+  },
+  {
+   "name": "Modesto Engine Exchange",
+   "city": "Modesto",
+   "type": "individual",
+   "daysSince": 0,
+   "orders": 22,
+   "spend": 37025,
+   "last": "2026-07-10"
+  },
+  {
+   "name": "Juan Hernandez",
+   "city": "Salinas",
+   "type": "individual",
+   "daysSince": 1000,
+   "orders": 18,
+   "spend": 34692,
+   "last": "2023-10-14"
+  },
+  {
+   "name": "Mission Auto Dismantlers Inc",
+   "city": "Soledad",
+   "type": "shop",
+   "daysSince": 642,
+   "orders": 19,
+   "spend": 33995,
+   "last": "2024-10-06"
+  },
+  {
+   "name": "King City Garage",
+   "city": "King City",
+   "type": "shop",
+   "daysSince": 491,
+   "orders": 12,
+   "spend": 24543,
+   "last": "2025-03-06"
+  },
+  {
+   "name": "Peninsula Fleet Services",
+   "city": "Santa Clara",
+   "type": "shop",
+   "daysSince": 765,
+   "orders": 11,
+   "spend": 19808,
+   "last": "2024-06-05"
+  },
+  {
+   "name": "Greenfield Auto Parts",
+   "city": "Greenfield",
+   "type": "shop",
+   "daysSince": 853,
+   "orders": 9,
+   "spend": 16326,
+   "last": "2024-03-09"
+  },
+  {
+   "name": "San Jose Import Motors",
+   "city": "San Jose",
+   "type": "shop",
+   "daysSince": 541,
+   "orders": 10,
+   "spend": 16081,
+   "last": "2025-01-15"
+  },
+  {
+   "name": "Truckers Paradise Repair",
+   "city": "Fresno",
+   "type": "shop",
+   "daysSince": 370,
+   "orders": 4,
+   "spend": 15656,
+   "last": "2025-07-05"
+  },
+  {
+   "name": "David Okafor",
+   "city": "Monterey",
+   "type": "individual",
+   "daysSince": 1343,
+   "orders": 2,
+   "spend": 6265,
+   "last": "2022-11-05"
+  },
+  {
+   "name": "Steven Walker",
+   "city": "Santa Cruz",
+   "type": "individual",
+   "daysSince": 1151,
+   "orders": 2,
+   "spend": 3595,
+   "last": "2023-05-16"
+  },
+  {
+   "name": "Omar Siddiqui",
+   "city": "Fremont",
+   "type": "individual",
+   "daysSince": 1383,
+   "orders": 1,
+   "spend": 3385,
+   "last": "2022-09-26"
+  },
+  {
+   "name": "Ana Sotelo",
+   "city": "Watsonville",
+   "type": "individual",
+   "daysSince": 1369,
+   "orders": 1,
+   "spend": 3258,
+   "last": "2022-10-10"
+  },
+  {
+   "name": "Frank Deluca",
+   "city": "Hollister",
+   "type": "individual",
+   "daysSince": 688,
+   "orders": 2,
+   "spend": 2826,
+   "last": "2024-08-21"
+  },
+  {
+   "name": "Valley Smog & Muffler",
+   "city": "Hollister",
+   "type": "shop",
+   "daysSince": 642,
+   "orders": 1,
+   "spend": 1896,
+   "last": "2024-10-06"
+  },
+  {
+   "name": "Grace Kim",
+   "city": "Sunnyvale",
+   "type": "individual",
+   "daysSince": 665,
+   "orders": 1,
+   "spend": 1524,
+   "last": "2024-09-13"
+  },
+  {
+   "name": "Carlos Mendoza",
+   "city": "Soledad",
+   "type": "individual",
+   "daysSince": 1122,
+   "orders": 1,
+   "spend": 1032,
+   "last": "2023-06-14"
+  },
+  {
+   "name": "Patricia Nguyen",
+   "city": "San Jose",
+   "type": "individual",
+   "daysSince": 977,
+   "orders": 1,
+   "spend": 778,
+   "last": "2023-11-06"
+  },
+  {
+   "name": "Hector Villalobos",
+   "city": "Los Banos",
+   "type": "individual",
+   "daysSince": 956,
+   "orders": 1,
+   "spend": 358,
+   "last": "2023-11-27"
+  },
+  {
+   "name": "Mike Patterson",
+   "city": "Prunedale",
+   "type": "individual",
+   "daysSince": 503,
+   "orders": 1,
+   "spend": 132,
+   "last": "2025-02-22"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Palette: white paper, navy ink, one emerald accent.
+   The navy and the green echo the dashboards in the screenshots. */
+:root {
+  --paper: #ffffff;
+  --mist: #f2f5f4;
+  --ink: #0f1b2d;
+  --muted: #55637a;
+  --line: #dce3e8;
+  --accent: #0b7a53;
+  --mark: #ddf3e7;
+  color-scheme: light;
+}
+
+.dark {
+  /* A lifted navy with brighter secondary text, so body copy stays easy
+     to read. Muted text on paper is about 9 to 1. */
+  --paper: #172236;
+  --mist: #1e2c45;
+  --ink: #f3f6fa;
+  --muted: #bcc7d8;
+  --line: #364a69;
+  --accent: #62dfae;
+  --mark: #1b4b3f;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-mist: var(--mist);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-mark: var(--mark);
+  --font-sans: var(--font-text), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-headline), var(--font-text), ui-sans-serif, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--mark);
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    margin-inline: auto;
+    max-width: 72rem;
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 48rem) {
+    .wrap {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  .display {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  .text-link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+  }
+  .text-link:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.15rem;
+    border-radius: 0.5rem;
+    background: var(--ink);
+    color: var(--paper);
+    font-weight: 500;
+  }
+  .button:hover {
+    background: var(--accent);
+    color: #ffffff;
+  }
+  .dark .button:hover {
+    color: var(--paper);
+  }
+
+  .prose-measure {
+    max-width: 62ch;
+  }
+}
+
+/* The strip of screenshots on the home page scrolls sideways without a
+   visible scrollbar. Its left edge lines up with the page column and its
+   right edge runs off the screen. */
+.reel {
+  --reel-start: 1.5rem;
+  padding-inline: var(--reel-start) 1.5rem;
+  scroll-padding-inline-start: var(--reel-start);
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+}
+@media (min-width: 48rem) {
+  .reel {
+    --reel-start: 2.5rem;
+  }
+}
+@media (min-width: 72rem) {
+  .reel {
+    --reel-start: calc((100vw - 72rem) / 2 + 2.5rem);
+  }
+}
+.reel::-webkit-scrollbar {
+  display: none;
+}
+.reel > li {
+  scroll-snap-align: start;
+}
